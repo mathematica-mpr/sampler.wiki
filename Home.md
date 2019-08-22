@@ -1,14 +1,14 @@
 Welcome to the sampler wiki!
 
 We describe a few use cases for our app.
-The code in this repo, as well as in the other sampler repos ([sampler-api](https://github.com/mathematica-mpr/sampler-api) and [sampler-spa](https://github.com/mathematica-mpr/sampler-api)) produces a server-less application written in Typescript with an Angular framework, powered by a .NET Core back-end that runs a Bayesian-flavored Monte Carlo model written in Go. 
-This app produces a confusion matrix with distributions of each metric. 
+The code in this repo, as well as in the other sampler repos ([sampler-api](https://github.com/mathematica-mpr/sampler-api) and [sampler-spa](https://github.com/mathematica-mpr/sampler-api)) produces a server-less application written in Typescript with an Angular framework, powered by a .NET Core back-end that runs a Bayesian-flavored Monte Carlo model written in Go.
+This app produces a confusion matrix with distributions of each metric.
 
 Read along for an example of what this means...
 
 # Ethics in AI
 
-##  About Mathematica 
+##  About Mathematica
 
 + Established in 1968
 + We are the insight partner that illuminates the path to progress for public and private sector changemakers .
@@ -17,11 +17,11 @@ Read along for an example of what this means...
 + **Employee-owned since 1986**
 + Reimagining the way the world gathers and uses data, we uncover the evidence that offers our partners the confidence and clarity they need to find out what can be done, how to make it happen, and where to go next.
 
-##  Our Office Locations 
+##  Our Office Locations
 
-![](blob/master/images/offices.png)
+![](offices.png)
 
-##  Data Science at Mathematica 
+##  Data Science at Mathematica
 
 + Remote, virtual community of 40+ staff
 	+ Born out of statistics
@@ -35,7 +35,7 @@ Read along for an example of what this means...
 	+ Strategic investments
 [Born out of statistics](https://amstat.tandfonline.com/doi/full/10.1080/00031305.2016.1255256#.XVwBX-hKiUk)
 
-##  Agenda 
+##  Agenda
 
 + Background
 + How it works in theory
@@ -44,22 +44,22 @@ Read along for an example of what this means...
 + Concluding remarks & next steps
 
 
-##  Background 
+##  Background
 
 
-###  Confusion matrix 
+###  Confusion matrix
 
 + Machine learning algorithms used to predict binary outcomes rely on the confusion matrix to compare and validate models
 
-[[images/matrix.png]]
+![](matrix.png)
 
-###  Application to ethics 
+###  Application to ethics
 
 + Work by Mitchell et al. suggests the use of an augmented confusion matrix to assess algorithmic fairness by comparing metric performance across groups
 
-[[images/augmatrix.png]]
+![](augmatrix.png)
 
-###  Motivating example 
+###  Motivating example
 
 + COMPAS
 	+ C orrectional O ffender M anagement P rofiling for A lternative S anctions
@@ -69,7 +69,7 @@ Read along for an example of what this means...
 	+ Compared predicted recidivism rate to actual recidivism rate of defendants
 	+ Showed  it disproportionally incorrectly flag black defendants compared to white defendants
 
-###  How to assess unfairness of COMPAS 
+###  How to assess unfairness of COMPAS
 
 + Compare rates between two subgroups: black and white defendants
 + COMPAS claims rates between groups match
@@ -79,7 +79,7 @@ Read along for an example of what this means...
 	+ False Negative Rates (FNR) = misclassification as lower risk
 	+ False Positive Rates (FPR) = misclassification as higher risk
 
-###  How certain are we that an algorithm is unfair? 
+###  How certain are we that an algorithm is unfair?
 
 + Current applications of confusion matrix approach to assessing fairness ignore uncertainty
 + Potential problems
@@ -88,36 +88,36 @@ Read along for an example of what this means...
 	+ Low prevalence
 		+ It can be especially tricky to assess performance of an algorithm that handles events with a low prevalence
 
-###  Our contribution 
+###  Our contribution
 
 + Framework for assessing algorithmic fairness with uncertainty
 + Builds on work from Mitchell et al. on augmented confusion matrix for AI fairness
 + Free, automated tool that is customizable to your data
 + Built on AWS, powered by Bayesian-flavored Monte Carlo models
 
-##  How it works in theory 
+##  How it works in theory
 
 
-###  Overview 
+###  Overview
 
-[[images/overview.png]]
+![](overview.png)
 
 ### Architecture
 
-[[images/architecture.png]]
+![](architecture.png)
 
-###  The models 
+###  The models
 
 + Our method takes a sample from our two Poisson distributions, feeds them in the Beta distribution, and takes a sample from this distribution.
 + We repeat this process in its entirety for each sample from the Beta distribution, so that the Beta distribution gets re-defined entirely with every draw.
 + We then build a distribution with each of our Beta samples.
 
 
-[[images/model.png]]
+![](model.png)
 
-##  How it works in practice 
+##  How it works in practice
 
-###  User input 
+###  User input
 
 + **Population** refers to the general population.
 	+ This is not necesarily a sample.
@@ -126,36 +126,36 @@ Read along for an example of what this means...
 + The values in the **confusion matrix (true positive, false positive, false negative and true negative)**
 	+ This should come from the sample you used in your study.
 
-[[images/input.png]]
+![](input.png)
 
-###  Output 
+###  Output
 
 + Distribution around the initial values provided
 + Description of metric triggered by mouse hover
 + Performance metrics produced by app
 
-[[images/output.png]]
+![](output.png)
 
 ## Example
 
-###  COMPAS 
+###  COMPAS
 
 [[images/table.png]]
 
-###  Try to plug these numbers in the app! 
+###  Try to plug these numbers in the app!
 
 + http://www.ethics-mathematica.com/
 [http://www.ethics-mathematica.com/](http://www.ethics-mathematica.com/)
 
-###  Black defendants 
+###  Black defendants
 
-[[images/black.png]]
+![](black.png)
 
-###  White defendants 
+###  White defendants
 
-[[images/white.png]]
+![](white.png)
 
-###  Summary 
+###  Summary
 
 + FNR
 	+ ProPublica suggests white defendants who did get rearrested were nearly twice as likely to be misclassified as low risk
@@ -169,16 +169,16 @@ Read along for an example of what this means...
 		+ PPV (W: 0.690 ; B: 0.616)
 		+ NPV (W: 0.384 ; B: 0.336)
 
-##  Next steps & concluding remarks 
+##  Next steps & concluding remarks
 
-###  Next steps 
+###  Next steps
 
 + Application to other topics
 + Storyboard
 + Relaxing distributional assumptions
 + Testing edge cases
 
-###  Conclusion 
+###  Conclusion
 
 + Free, open-source tool for AI ethics
 + Bayesian flavor provides uncertainty estimates
@@ -190,7 +190,7 @@ Read along for an example of what this means...
 		+ [Mathematica- mpr /sampler- api](https://github.com/mathematica-mpr/sampler-api)
 [api](https://github.com/mathematica-mpr/sampler-api)
 
-##  Additional info 
+##  Additional info
 
 ###  References	 
 
@@ -202,9 +202,9 @@ Read along for an example of what this means...
 	+ [ProPublica's detailed article](https://www.propublica.org/article/how-we-analyzed-the-compas-recidivism-algorithm)
 	+ [ProPublica's Github](https://github.com/propublica/compas-analysis)
 
-###  Model 
+###  Model
 
-####  The model(s) 
+####  The model(s)
 
 + A Beta distribution that provides the probability of true positives, true negatives, false negatives and false positives in our population.
 + This Beta distribution takes two parameters, alpha and beta, which signify the number of ?successes? and ?failures?, respectively.
@@ -213,22 +213,21 @@ Read along for an example of what this means...
 + with our probability with mean
 + For the distribution of true positives, we would have:
 
-[[images/moremodel1.png]]
+![](moremodel1.png)
 
-####  The model(s) 
+####  The model(s)
 
 + Each parameter of the Beta distribution has a Poisson prior.
 + The Poisson distribution is centered around a mean provided by the input values of alpha and beta.
 + For the distribution of true positives, we would have:
 
-[[images/moremodel2.png]]
+![](modemodel2.png)
 
-####  The model(s) 
+####  The model(s)
 
 + Now that we our Beta distribution defined, and pinned by our two Poisson priors, we can start sampling!
 + Our method takes a sample from our two Poisson distributions, feeds them in the Beta distribution, and takes a sample from this distribution.
 + We repeat this process in its entirety for each sample from the Beta distribution, so that the Beta distribution gets re-defined entirely with every draw.
 + We then build a distribution with each of our Beta samples.
 
-[[images/model.png]]
-
+![](model.png)
