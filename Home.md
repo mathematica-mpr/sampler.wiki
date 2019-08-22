@@ -1,8 +1,10 @@
 Welcome to the sampler wiki!
 
 We describe a few use cases for our app.
-The code in this repo, as well as in the other sampler repos ([sampler-api](https://github.com/mathematica-mpr/sampler-api) and [sampler-spa](https://github.com/mathematica-mpr/sampler-api)) produces a front-end app written in Typescript with an Angular framework, powered by a .NET Core back-end that runs a Bayesian-flavored Monte Carlo model written in Go. ***server less application**
-This app produces a confusion matrix with distributions of each metric. Read along for an example of what this means.
+The code in this repo, as well as in the other sampler repos ([sampler-api](https://github.com/mathematica-mpr/sampler-api) and [sampler-spa](https://github.com/mathematica-mpr/sampler-api)) produces a server-less application written in Typescript with an Angular framework, powered by a .NET Core back-end that runs a Bayesian-flavored Monte Carlo model written in Go. 
+This app produces a confusion matrix with distributions of each metric. 
+
+Read along for an example of what this means...
 
 # Ethics in AI
 
@@ -179,21 +181,11 @@ This app produces a confusion matrix with distributions of each metric. Read alo
 + Free, open-source tool for AI ethics
 + Bayesian flavor provides uncertainty estimates
 + Feedback welcome!
-	+ abohl@mathematica-mpr.com
+	+ [abohl@mathematica-mpr.com](mailto:abohl@mathematica-mpr.com)
 	+ Github
-		+ Mathematica- mpr /sampler
-		+ Mathematica- mpr /sampler-spa
-		+ Mathematica- mpr /sampler- api
-[abohl@mathematica-mpr.com](https://github.com/mathematica-mpr/sampler)
-[Mathematica-](mailto:abohl@mathematica-mpr.com)
-[mpr](https://github.com/mathematica-mpr/sampler-api)
-[/sampler](https://github.com/mathematica-mpr/sampler-spa)
-[Mathematica-](https://github.com/mathematica-mpr/sampler)
-[mpr](mailto:abohl@mathematica-mpr.com)
-[/sampler-spa](https://github.com/mathematica-mpr/sampler-api)
-[Mathematica-](https://github.com/mathematica-mpr/sampler-spa)
-[mpr](https://github.com/mathematica-mpr/sampler)
-[/sampler-](mailto:abohl@mathematica-mpr.com)
+		+ [Mathematica- mpr /sampler](https://github.com/mathematica-mpr/sampler)
+		+ [Mathematica- mpr /sampler-spa](https://github.com/mathematica-mpr/sampler-spa)
+		+ [Mathematica- mpr /sampler- api](https://github.com/mathematica-mpr/sampler-api)
 [api](https://github.com/mathematica-mpr/sampler-api)
 
 ##  Additional info 
@@ -201,23 +193,12 @@ This app produces a confusion matrix with distributions of each metric. Read alo
 ###  References	 
 
 + Fairness in AI
-+  Mitchell et al .
-+  Reflections on Quantitative Fairness
+  + [Mitchell et al.](https://arxiv.org/pdf/1811.07867v2.pdf)
+  +  [Reflections on Quantitative Fairness](https://shiraamitchell.github.io/fairness)
 + COMPAS study
-	+ ProPublica?s main article 
-	+ ProPublica?s detailed article
-	+ ProPublica?s  Github
-[Mitchell ](https://shiraamitchell.github.io/fairness)
-[et al](https://arxiv.org/pdf/1811.07867v2.pdf)
-[.](https://github.com/propublica/compas-analysis)
-[Reflections on Quantitative Fairness ](https://www.propublica.org/article/how-we-analyzed-the-compas-recidivism-algorithm)
-[ProPublica?s](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing)
-[ main article](https://shiraamitchell.github.io/fairness)
-[ProPublica?s](https://arxiv.org/pdf/1811.07867v2.pdf)
-[ detailed article](https://github.com/propublica/compas-analysis)
-[ProPublica?s](https://www.propublica.org/article/how-we-analyzed-the-compas-recidivism-algorithm)
-[ ](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing)
-[Github](https://shiraamitchell.github.io/fairness)
+	+ [ProPublica's main article](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing)
+	+ [ProPublica's detailed article](https://www.propublica.org/article/how-we-analyzed-the-compas-recidivism-algorithm)
+	+ [ProPublica's Github](https://github.com/propublica/compas-analysis)
 
 ###  Model 
 
