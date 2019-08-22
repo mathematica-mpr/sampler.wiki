@@ -51,7 +51,7 @@ Read along for an example of what this means...
 
 + Machine learning algorithms used to predict binary outcomes rely on the confusion matrix to compare and validate models
 
-![](assets/img/matrix.png)
+[[images/matrix.png]]
 
 ###  Application to ethics 
 
