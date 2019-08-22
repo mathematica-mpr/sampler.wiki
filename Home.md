@@ -19,7 +19,7 @@ Read along for an example of what this means...
 
 ##  Our Office Locations 
 
-<figure><img src="offices.png"><figcaption>image caption</figcaption></figure>
+[[git@github.com:mathematica-mpr/sampler.wiki.git/offices.png]]
 
 ##  Data Science at Mathematica 
 
