@@ -19,7 +19,7 @@ Read along for an example of what this means...
 
 ##  Our Office Locations 
 
-[[images/offices.png]]
+![](blob/master/images/offices.png)
 
 ##  Data Science at Mathematica 
 
@@ -51,13 +51,13 @@ Read along for an example of what this means...
 
 + Machine learning algorithms used to predict binary outcomes rely on the confusion matrix to compare and validate models
 
-![](assets/img/matrix.png)
+[[images/matrix.png]]
 
 ###  Application to ethics 
 
 + Work by Mitchell et al. suggests the use of an augmented confusion matrix to assess algorithmic fairness by comparing metric performance across groups
 
-![](assets/img/augmatrix.png)
+[[images/augmatrix.png]]
 
 ###  Motivating example 
 
@@ -100,11 +100,11 @@ Read along for an example of what this means...
 
 ###  Overview 
 
-![](assets/img/overview.png)
+[[images/overview.png]]
 
 ### Architecture
 
-![](assets/img/architecture.png)
+[[images/architecture.png]]
 
 ###  The models 
 
@@ -112,7 +112,8 @@ Read along for an example of what this means...
 + We repeat this process in its entirety for each sample from the Beta distribution, so that the Beta distribution gets re-defined entirely with every draw.
 + We then build a distribution with each of our Beta samples.
 
-![](assets/img/model.png)
+
+[[images/model.png]]
 
 ##  How it works in practice 
 
@@ -124,20 +125,22 @@ Read along for an example of what this means...
 	+ Similarly to the population, this number can be different than the prevalence in the sample you used in your study.
 + The values in the **confusion matrix (true positive, false positive, false negative and true negative)**
 	+ This should come from the sample you used in your study.
-![](assets/img/input.png)
+
+[[images/input.png]]
 
 ###  Output 
 
 + Distribution around the initial values provided
 + Description of metric triggered by mouse hover
 + Performance metrics produced by app
-![](assets/img/output.png)
+
+[[images/output.png]]
 
 ## Example
 
 ###  COMPAS 
 
-![](assets/img/table.png)
+[[images/table.png]]
 
 ###  Try to plug these numbers in the app! 
 
@@ -146,11 +149,11 @@ Read along for an example of what this means...
 
 ###  Black defendants 
 
-![](assets/img/black.png)
+[[images/black.png]]
 
 ###  White defendants 
 
-![](assets/img/white.png)
+[[images/white.png]]
 
 ###  Summary 
 
@@ -210,7 +213,7 @@ Read along for an example of what this means...
 + with our probability with mean
 + For the distribution of true positives, we would have:
 
-![](assets/img/moremodel1.png)
+[[images/moremodel1.png]]
 
 ####  The model(s) 
 
@@ -218,7 +221,7 @@ Read along for an example of what this means...
 + The Poisson distribution is centered around a mean provided by the input values of alpha and beta.
 + For the distribution of true positives, we would have:
 
-![](assets/img/moremodel2.png)
+[[images/moremodel2.png]]
 
 ####  The model(s) 
 
@@ -227,5 +230,5 @@ Read along for an example of what this means...
 + We repeat this process in its entirety for each sample from the Beta distribution, so that the Beta distribution gets re-defined entirely with every draw.
 + We then build a distribution with each of our Beta samples.
 
-![](assets/img/model.png)
+[[images/model.png]]
 
