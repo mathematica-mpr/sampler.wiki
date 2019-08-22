@@ -140,7 +140,7 @@ Read along for an example of what this means...
 
 ###  COMPAS 
 
-![](../images/architecture.png)
+[[images/table.png]]
 
 ###  Try to plug these numbers in the app! 
 
@@ -149,11 +149,11 @@ Read along for an example of what this means...
 
 ###  Black defendants 
 
-![](assets/img/black.png)
+[[images/black.png]]
 
 ###  White defendants 
 
-![](assets/img/white.png)
+[[images/white.png]]
 
 ###  Summary 
 
@@ -213,7 +213,7 @@ Read along for an example of what this means...
 + with our probability with mean
 + For the distribution of true positives, we would have:
 
-![](assets/img/moremodel1.png)
+[[images/moremodel1.png]]
 
 ####  The model(s) 
 
@@ -221,7 +221,7 @@ Read along for an example of what this means...
 + The Poisson distribution is centered around a mean provided by the input values of alpha and beta.
 + For the distribution of true positives, we would have:
 
-![](assets/img/moremodel2.png)
+[[images/moremodel2.png]]
 
 ####  The model(s) 
 
@@ -230,5 +230,5 @@ Read along for an example of what this means...
 + We repeat this process in its entirety for each sample from the Beta distribution, so that the Beta distribution gets re-defined entirely with every draw.
 + We then build a distribution with each of our Beta samples.
 
-![](assets/img/model.png)
+[[images/model.png]]
 
