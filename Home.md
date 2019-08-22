@@ -19,7 +19,7 @@ Read along for an example of what this means...
 
 ##  Our Office Locations 
 
-![](../../blob/master/offices.png)
+<figure><img src="offices.png"><figcaption>image caption</figcaption></figure>
 
 ##  Data Science at Mathematica 
 
