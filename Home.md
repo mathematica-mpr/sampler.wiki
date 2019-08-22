@@ -19,7 +19,7 @@ Read along for an example of what this means...
 
 ##  Our Office Locations 
 
-![ ](https://github.com/mathematica-mpr/sampler/blob/master/wiki/img/architecture.png)
+![ ](https://github.com/mathematica-mpr/sampler/master/wiki/img/architecture.png)
 
 ##  Data Science at Mathematica 
 
