@@ -19,7 +19,7 @@ Read along for an example of what this means...
 
 ##  Our Office Locations 
 
-![](git@github.com:mathematica-mpr/sampler.wiki.git/offices.png)
+[ ](offices.png " ")
 
 ##  Data Science at Mathematica 
 
