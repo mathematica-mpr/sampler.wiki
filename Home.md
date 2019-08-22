@@ -20,7 +20,7 @@ Read along for an example of what this means...
 ##  Our Office Locations 
 
 
-![](assets/img/image11.png)
+![](https://github.com/mathematica-mpr/sampler/wiki/assets/img/image11.png)
 
 ##  Data Science at Mathematica 
 
