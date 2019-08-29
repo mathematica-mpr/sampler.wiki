@@ -72,21 +72,21 @@
 
 <img src="https://user-images.githubusercontent.com/33128007/63946519-44f46e00-ca43-11e9-99d6-00877e6bcddd.png" width=500/>
 
+<p>
+</p>
+
 ####  The model(s)
 
 + A Beta distribution that provides the probability of true positives, true negatives, false negatives and false positives in our population.
-+ This Beta distribution takes two parameters, alpha and beta, which signify the number of ?successes? and ?failures?, respectively.
++ This Beta distribution takes two parameters, alpha and beta, which signify the number of "successes" and "failures", respectively.
 + This distribution is centered around values of alpha and beta for each pane of the confusion matrix.
 + For example, the distribution of true positives will be centered around the fraction of true positives to false negatives.
-+ with our probability with mean
-+ For the distribution of true positives, we would have:
 
 <img src="https://user-images.githubusercontent.com/33128007/63946539-4aea4f00-ca43-11e9-9679-9b0dd338ded7.png" width=250/>
 
 
 + Each parameter of the Beta distribution has a Poisson prior.
 + The Poisson distribution is centered around a mean provided by the input values of alpha and beta.
-+ For the distribution of true positives, we would have:
 
 <img src="https://user-images.githubusercontent.com/33128007/63946540-4aea4f00-ca43-11e9-8b9a-9d4da4d46475.png" width=250/>
 
