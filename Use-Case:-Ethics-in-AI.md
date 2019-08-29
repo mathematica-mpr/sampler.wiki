@@ -1,5 +1,3 @@
-# Use case: ethics in AI
-
 ##  Contents
 
 + Background
