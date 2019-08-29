@@ -21,6 +21,8 @@ Read along for an example of what this means...
 
 ![](offices.png)
 
+<img src="offices.png" alt="settings menu" />
+
 ##  Data Science at Mathematica
 
 + Remote, virtual community of 40+ staff
