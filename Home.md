@@ -8,36 +8,7 @@ Read along for an example of what this means...
 
 # Ethics in AI
 
-##  About Mathematica
-
-+ Established in 1968
-+ We are the insight partner that illuminates the path to progress for public and private sector changemakers .
-+ 1,200+ employees
-+ Our experts dive into urgent social challenges with rigor and objectivity to surface evidence and understanding that weathers the toughest tests.
-+ **Employee-owned since 1986**
-+ Reimagining the way the world gathers and uses data, we uncover the evidence that offers our partners the confidence and clarity they need to find out what can be done, how to make it happen, and where to go next.
-
-##  Our Office Locations
-
-![](offices.png)
-
-<img src="offices.png" alt="settings menu" />
-
-##  Data Science at Mathematica
-
-+ Remote, virtual community of 40+ staff
-	+ Born out of statistics
-+ Primarily concentrated in healthcare
-+ Close connections to data engineers, researchers, and developers
-+ What defines the community?
-	+ Training (tooling, methods, reproducible research)
-	+ User groups and chatrooms
-	+ Knowledge management
-	+ Data acquisition
-	+ Strategic investments
-[Born out of statistics](https://amstat.tandfonline.com/doi/full/10.1080/00031305.2016.1255256#.XVwBX-hKiUk)
-
-##  Agenda
+##  Contents
 
 + Background
 + How it works in theory
@@ -142,7 +113,7 @@ Read along for an example of what this means...
 
 ###  COMPAS
 
-[[images/table.png]]
+![][table.png]
 
 ###  Try to plug these numbers in the app!
 
