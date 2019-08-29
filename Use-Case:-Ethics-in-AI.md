@@ -75,7 +75,7 @@
 <p>
 </p>
 
-####  The model(s)
+####  Model(s)
 
 + A Beta distribution that provides the probability of true positives, true negatives, false negatives and false positives in our population.
 + This Beta distribution takes two parameters, alpha and beta, which signify the number of "successes" and "failures", respectively.
@@ -154,7 +154,7 @@
 		+ PPV (W: 0.690 ; B: 0.616)
 		+ NPV (W: 0.384 ; B: 0.336)
 
-##  Next steps & concluding remarks
+##  Next steps & conclusion
 
 ###  Next steps
 
