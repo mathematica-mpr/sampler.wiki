@@ -24,7 +24,9 @@ Read along for an example of what this means...
 
 + Machine learning algorithms used to predict binary outcomes rely on the confusion matrix to compare and validate models
 
-![](matrix.png)
+<center><img src=
+"https://user-images.githubusercontent.com/33128007/63946537-4aea4f00-ca43-11e9-9cce-2a3fc722361f.png"
+width=500></center>
 
 ###  Application to ethics
 
