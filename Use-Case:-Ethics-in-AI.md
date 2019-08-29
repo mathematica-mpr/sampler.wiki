@@ -110,8 +110,7 @@
 
 ###  Try to plug these numbers in the app!
 
-+ http://www.ethics-mathematica.com/
-[http://www.ethics-mathematica.com/](http://www.ethics-mathematica.com/)
++ [http://www.ethics-mathematica.com/](http://www.ethics-mathematica.com/)
 
 ###  Black defendants
 
