@@ -113,7 +113,7 @@ Read along for an example of what this means...
 
 ###  COMPAS
 
-![][table.png]
+![](table.png)
 
 ###  Try to plug these numbers in the app!
 
