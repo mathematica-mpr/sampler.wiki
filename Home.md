@@ -7,4 +7,4 @@ This app produces a confusion matrix with distributions of each metric.
 Select one of our use cases below for example applications:
 
 + [Ethics in AI](https://github.com/mathematica-mpr/sampler/wiki/Use-Case:-Ethics-in-AI)
-+ [Rare events prediction](https://github.com/mathematica-mpr/sampler/wiki/Use-Case:-Rare-Events-Prediction)
++ [Prediction for rare events](https://github.com/mathematica-mpr/sampler/wiki/Use-Case:-Rare-Events-Prediction)
