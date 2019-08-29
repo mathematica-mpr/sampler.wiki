@@ -6,4 +6,4 @@ This app produces a confusion matrix with distributions of each metric.
 
 Select one of our use cases below for example applications:
 
-+ [https://github.com/mathematica-mpr/sampler/wiki/Ethics-in-AI](Ethics in AI)
++ [Ethics in AI](https://github.com/mathematica-mpr/sampler/wiki/Ethics-in-AI)
