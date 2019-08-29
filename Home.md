@@ -5,3 +5,5 @@ The code in this repo, as well as in the other sampler repos ([sampler-api](http
 This app produces a confusion matrix with distributions of each metric.
 
 Select one of our use cases below for example applications:
+
++ [https://github.com/mathematica-mpr/sampler/wiki/Ethics-in-AI](Ethics in AI)
