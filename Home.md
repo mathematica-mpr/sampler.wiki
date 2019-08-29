@@ -8,3 +8,7 @@ Select one of our use cases below for example applications:
 
 + [Assessing algorithmic fairness](https://github.com/mathematica-mpr/sampler/wiki/Use-Case:-Ethics-in-AI)
 + [Prediction for rare events](https://github.com/mathematica-mpr/sampler/wiki/Use-Case:-Rare-Events-Prediction)
+
+Or play with the app directly:
+
++ http://www.ethics-mathematica.com/
