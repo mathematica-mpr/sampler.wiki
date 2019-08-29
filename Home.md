@@ -24,15 +24,13 @@ Read along for an example of what this means...
 
 + Machine learning algorithms used to predict binary outcomes rely on the confusion matrix to compare and validate models
 
-<center><img src=
-"https://user-images.githubusercontent.com/33128007/63946537-4aea4f00-ca43-11e9-9cce-2a3fc722361f.png"
-width=500></center>
+<img src="https://user-images.githubusercontent.com/33128007/63946537-4aea4f00-ca43-11e9-9cce-2a3fc722361f.png" width=500/>
 
 ###  Application to ethics
 
 + Work by Mitchell et al. suggests the use of an augmented confusion matrix to assess algorithmic fairness by comparing metric performance across groups
 
-![](augmatrix.png)
+<img src="https://user-images.githubusercontent.com/33128007/63946521-44f46e00-ca43-11e9-9879-a102bf823e4d.png" width=500/>
 
 ###  Motivating example
 
@@ -75,11 +73,11 @@ width=500></center>
 
 ###  Overview
 
-![](overview.png)
+<img src="https://user-images.githubusercontent.com/33128007/63946544-4b82e580-ca43-11e9-94fe-ae53cc6c9bd0.png" width=500/>
 
 ### Architecture
 
-![](architecture.png)
+<img src="https://user-images.githubusercontent.com/33128007/63946519-44f46e00-ca43-11e9-99d6-00877e6bcddd.png" width=500/>
 
 ###  The models
 
@@ -88,7 +86,8 @@ width=500></center>
 + We then build a distribution with each of our Beta samples.
 
 
-![](model.png)
+<img src="https://user-images.githubusercontent.com/33128007/63946538-4aea4f00-ca43-11e9-9bd3-2780531b3c5b.png" width=500/>
+
 
 ##  How it works in practice
 
@@ -101,7 +100,8 @@ width=500></center>
 + The values in the **confusion matrix (true positive, false positive, false negative and true negative)**
 	+ This should come from the sample you used in your study.
 
-![](input.png)
+<img src="https://user-images.githubusercontent.com/33128007/63946536-4aea4f00-ca43-11e9-91b3-a02c2760f507.png" width=500/>
+
 
 ###  Output
 
@@ -109,13 +109,14 @@ width=500></center>
 + Description of metric triggered by mouse hover
 + Performance metrics produced by app
 
-![](output.png)
+<img src="https://user-images.githubusercontent.com/33128007/63946542-4aea4f00-ca43-11e9-9678-54939aa09a8f.png" width=500/>
+
 
 ## Example
 
 ###  COMPAS
 
-![](table.png)
+<img src="https://user-images.githubusercontent.com/33128007/63946545-4b82e580-ca43-11e9-90dc-575f89acc94d.png" width=500/>
 
 ###  Try to plug these numbers in the app!
 
@@ -124,11 +125,11 @@ width=500></center>
 
 ###  Black defendants
 
-![](black.png)
+<img src="https://user-images.githubusercontent.com/33128007/63946518-44f46e00-ca43-11e9-9110-b96c4c161a8e.png" width=500/>
 
 ###  White defendants
 
-![](white.png)
+<img src="https://user-images.githubusercontent.com/33128007/63946534-4a51b880-ca43-11e9-8469-c1deae1ef417.png" width=500/>
 
 ###  Summary
 
@@ -188,7 +189,7 @@ width=500></center>
 + with our probability with mean
 + For the distribution of true positives, we would have:
 
-![](moremodel1.png)
+<img src="https://user-images.githubusercontent.com/33128007/63946539-4aea4f00-ca43-11e9-9679-9b0dd338ded7.png" width=500/>
 
 ####  The model(s)
 
@@ -196,7 +197,7 @@ width=500></center>
 + The Poisson distribution is centered around a mean provided by the input values of alpha and beta.
 + For the distribution of true positives, we would have:
 
-![](modemodel2.png)
+<img src="https://user-images.githubusercontent.com/33128007/63946540-4aea4f00-ca43-11e9-8b9a-9d4da4d46475.png" width=500/>
 
 ####  The model(s)
 
@@ -205,4 +206,4 @@ width=500></center>
 + We repeat this process in its entirety for each sample from the Beta distribution, so that the Beta distribution gets re-defined entirely with every draw.
 + We then build a distribution with each of our Beta samples.
 
-![](model.png)
+<img src="https://user-images.githubusercontent.com/33128007/63946538-4aea4f00-ca43-11e9-9bd3-2780531b3c5b.png" width=500/>
