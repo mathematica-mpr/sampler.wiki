@@ -6,7 +6,7 @@ This app produces a confusion matrix with distributions of each metric.
 
 Read along for an example of what this means...
 
-# Ethics in AI
+# Use case: ethics in AI
 
 ##  Contents
 
