@@ -49,6 +49,8 @@ It contains the following components.
 
 As we were designing our algorithm, we found an article with a meta-analysis describing various rates of Positive Predicted Value (PPV) for this event using a different population than the one we were using for our study.
 
+![(Winters et al, 2016)](https://user-images.githubusercontent.com/33128007/64438752-a85f4b00-d096-11e9-97df-9d0547e4590a.PNG)
+
 We plugged national rates and the rates we found from the literature into the app and extrapolated how likely the author was to have found his values.
 
 * Population inputs:
