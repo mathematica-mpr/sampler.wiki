@@ -52,16 +52,14 @@ As we were designing our algorithm, we found an article with a meta-analysis des
 We plugged national rates and the rates we found from the literature into the app and extrapolated how likely the author was to have found his values.
 
 * Population inputs:
-
-** PSI 12 has a population size of 65,936 patients.
-** The prevalence for this event is rare (thankfully for us) at 3.72 per thousand, or a rate of 0.00372.
+    * PSI 12 has a population size of 65,936 patients.
+    * The prevalence for this event is rare (thankfully for us) at 3.72 per thousand, or a rate of 0.00372.
 
 * Sample inputs:
-
-** True Positives: 62
-** False Positives: 39
-** True Negatives: 41
-** False Negatives: 1400
+    * True Positives: 62
+    * False Positives: 39
+    * True Negatives: 41
+    * False Negatives: 1400
 
 According to our app, the most likely rates of PPV will be between 0.610 and 0.620. Some of the PPV rates reported by the article are above 0.70 and some below 0.60, which seem unlikely. The most probable rate the article reports is 0.6346, although given our model, there is still a 99% chance that the real PPV is below this rate.
 
