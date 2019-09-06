@@ -52,10 +52,12 @@ As we were designing our algorithm, we found an article with a meta-analysis des
 We plugged national rates and the rates we found from the literature into the app and extrapolated how likely the author was to have found his values.
 
 * Population inputs:
+
 ** PSI 12 has a population size of 65,936 patients.
 ** The prevalence for this event is rare (thankfully for us) at 3.72 per thousand, or a rate of 0.00372.
 
 * Sample inputs:
+
 ** True Positives: 62
 ** False Positives: 39
 ** True Negatives: 41
