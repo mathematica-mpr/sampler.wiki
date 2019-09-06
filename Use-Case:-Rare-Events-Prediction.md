@@ -49,7 +49,7 @@ It contains the following components.
 
 As we were designing our algorithm, we found an article with a meta-analysis describing various rates of Positive Predicted Value (PPV) for this event using a different population than the one we were using for our study.
 
-![source: Winters et al, 2016](https://user-images.githubusercontent.com/33128007/64438752-a85f4b00-d096-11e9-97df-9d0547e4590a.PNG)
+<img src="https://user-images.githubusercontent.com/33128007/64438752-a85f4b00-d096-11e9-97df-9d0547e4590a.PNG" alt = "source: Winters et al, 2016" width=500/>
 
 We plugged national rates and the rates we found from the literature into the app and extrapolated how likely the author was to have found his values.
 
@@ -63,7 +63,7 @@ We plugged national rates and the rates we found from the literature into the ap
     * True Negatives: 41
     * False Negatives: 1400
 
-![](https://user-images.githubusercontent.com/33128007/64439007-1572e080-d097-11e9-8acd-fede25d6d7e3.PNG)
+<img src="https://user-images.githubusercontent.com/33128007/64439007-1572e080-d097-11e9-8acd-fede25d6d7e3.PNG" width=500/>
 
 According to our app, the most likely rates of PPV will be between 0.610 and 0.620. Some of the PPV rates reported by the article are above 0.70 and some below 0.60, which seem unlikely. The most probable rate the article reports is 0.6346, although given our model, there is still a 99% chance that the real PPV is below this rate.
 
