@@ -43,7 +43,7 @@ Now that our Beta distribution defined, and pinned by our two Poisson priors, we
 
 ## Application
 
-As we were designing our algorithm, we found an article with a meta-analysis describing various rates of Positive Predicted Value (PPV) for this event using a different population than the one we were using for our study.
+As we were designing our algorithm, we found an article with a meta-analysis describing various rates of Positive Predicted Value (PPV) for PSI12 using a different population than the one we were using for our study.
 
 <img src="https://user-images.githubusercontent.com/33128007/64438752-a85f4b00-d096-11e9-97df-9d0547e4590a.PNG" alt = "source: Winters et al, 2016" width=500/>
 
@@ -51,9 +51,9 @@ We plugged national rates and the rates we found from the literature into the ap
 
 * Population inputs:
     * PSI 12 has a population size of 65,936 patients.
-    * The prevalence for this event is rare (thankfully for us) at 3.72 per thousand, or a rate of 0.00372.
+    * The prevalence for this event is 3.72 per thousand, or a rate of 0.00372.
 
-* Sample inputs:
+* Sample inputs from our literature review:
     * True Positives: 62
     * False Positives: 39
     * True Negatives: 41
@@ -65,7 +65,7 @@ According to our app, the most likely rates of PPV will be between 0.610 and 0.6
 
 ## Conclusion
 
-It seems that none of the rates reported in the paper are likely according to our model. This finding supports the volatility of rates for models predicting rare events. The application we designed provides a useful tool to gauge a 95% credible interval in which our rate should be.
+It seems that none of the rates reported in the paper are likely according to our model. This finding supports the volatile nature of rates for models predicting rare events. The application we designed provides a useful tool to gauge a 95% credible interval in which our rate should be.
 
 As we keep working on our modeling for predicting this event, we will be using this application to assess the robustness of the estimates our model predicts. 
 
