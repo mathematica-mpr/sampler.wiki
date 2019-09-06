@@ -7,11 +7,11 @@
 
 ## Problem statement
 
-It is notoriously difficult to assess model performance when predicting rare events. Because algorithms attempting to model rare binary outcomes may be better off predicting no event at all, statisticians and data scientists need to make trade-offs between typical performance metrics. For example, many will opt for low precision in favor of high NPV and specificity (see confusion matrix below for a visual of what this means).
+It is notoriously difficult to assess model performance when predicting rare events. Because algorithms attempting to model rare binary outcomes may be better off predicting no event at all, statisticians and data scientists need to make trade-offs between typical performance metrics. For example, many will opt for low precision in favor of high NPV and specificity (see confusion matrix below for visual).
 
 <img src="https://user-images.githubusercontent.com/33128007/63946537-4aea4f00-ca43-11e9-9cce-2a3fc722361f.png" width=500/>
 
-We encountered this problem when designing an algorithm to predict an adverse condition that patients occasionally contract in hospitals as a result of an unsanitary environment. This indicator of patient safety is called Postoperative Pulmonary Embolism or Deep Vein Thrombosis (PSI 12). Luckily for all of us, this is a rare event, with a national prevalence of 3.72 per thousand. However, while this is good news for general health, it is not as good for our model. 
+We encountered this problem when designing an algorithm to predict an adverse condition that patients occasionally contract in hospitals as a result of an unsanitary environment. This indicator of patient safety is called Postoperative Pulmonary Embolism or Deep Vein Thrombosis (PSI 12). Luckily for all of us, this is a rare event, with a national prevalence of 3.72 per thousand. However, while this is good news for general health, it is not as good for our modeling purposes. 
 
 To help us design the algorithm, we wanted to get a sense of the robustness of our performance metrics. Ideally, we wanted to know the likelihood of the performance metrics we were reporting, such as sensitivity, specificity, Positive Predicted Value (PPV) and NPV. 
 
@@ -23,24 +23,20 @@ The model underpinning this app consists of a Bayesian-flavored Monte Carlo simu
 
 It contains the following components.
 
-+ A Beta distribution that provides the probability of true positives, true negatives, false negatives and false positives in our population.
-+ This Beta distribution takes two parameters, alpha and beta, which signify the number of "successes" and "failures", respectively.
-+ This distribution is centered around values of alpha and beta for each pane of the confusion matrix.
-+ For example, the distribution of true positives will be centered around the fraction of true positives to false negatives.
+* A Beta distribution that provides the probability of true positives, true negatives, false negatives and false positives in our population.
+    * This Beta distribution takes two parameters, alpha and beta, which signify the number of "successes" and "failures", respectively.
+    * This distribution is centered around values of alpha and beta for each pane of the confusion matrix.
+    * For example, the distribution of true positives will be centered around the fraction of true positives to false negatives.
 
-<img src="https://user-images.githubusercontent.com/33128007/63946539-4aea4f00-ca43-11e9-9679-9b0dd338ded7.png" width=250/>
+    <img src="https://user-images.githubusercontent.com/33128007/63946539-4aea4f00-ca43-11e9-9679-9b0dd338ded7.png" width=250/>
 
 
-+ Each parameter of the Beta distribution has a Poisson prior.
-+ The Poisson distribution is centered around a mean provided by the input values of alpha and beta.
+* Each parameter of the Beta distribution has a Poisson prior.
+* The Poisson distribution is centered around a mean provided by the input values of alpha and beta.
 
 <img src="https://user-images.githubusercontent.com/33128007/63946540-4aea4f00-ca43-11e9-8b9a-9d4da4d46475.png" width=250/>
 
-
-+ Now that we our Beta distribution defined, and pinned by our two Poisson priors, we can start sampling!
-+ Our method takes a sample from our two Poisson distributions, feeds them in the Beta distribution, and takes a sample from this distribution.
-+ We repeat this process in its entirety for each sample from the Beta distribution, so that the Beta distribution gets re-defined entirely with every draw.
-+ We then build a distribution with each of our Beta samples.
+Now that our Beta distribution defined, and pinned by our two Poisson priors, we can start sampling! Our method takes a sample from our two Poisson distributions, feeds them in the Beta distribution, and takes a sample from this distribution. We repeat this process in its entirety for each sample from the Beta distribution, so that the Beta distribution gets re-defined entirely with every draw. We then build a distribution with each of our Beta samples.
 
 <img src="https://user-images.githubusercontent.com/33128007/63946538-4aea4f00-ca43-11e9-9bd3-2780531b3c5b.png" width=250/>
 
