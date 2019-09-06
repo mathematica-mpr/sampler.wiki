@@ -77,26 +77,22 @@
 
 ####  Model(s)
 
-+ A Beta distribution that provides the probability of true positives, true negatives, false negatives and false positives in our population.
-+ This Beta distribution takes two parameters, alpha and beta, which signify the number of "successes" and "failures", respectively.
-+ This distribution is centered around values of alpha and beta for each pane of the confusion matrix.
-+ For example, the distribution of true positives will be centered around the fraction of true positives to false negatives.
+* A Beta distribution that provides the probability of true positives, true negatives, false negatives and false positives in our population.
+    * This Beta distribution takes two parameters, alpha and beta, which signify the number of "successes" and "failures", respectively.
+    * This distribution is centered around values of alpha and beta for each pane of the confusion matrix.
+    * For example, the distribution of true positives will be centered around the fraction of true positives to false negatives.
 
-<img src="https://user-images.githubusercontent.com/33128007/63946539-4aea4f00-ca43-11e9-9679-9b0dd338ded7.png" width=250/>
-
-
-+ Each parameter of the Beta distribution has a Poisson prior.
-+ The Poisson distribution is centered around a mean provided by the input values of alpha and beta.
-
-<img src="https://user-images.githubusercontent.com/33128007/63946540-4aea4f00-ca43-11e9-8b9a-9d4da4d46475.png" width=250/>
+    <img src="https://user-images.githubusercontent.com/33128007/63946539-4aea4f00-ca43-11e9-9679-9b0dd338ded7.png" width=250/>
 
 
-+ Now that we our Beta distribution defined, and pinned by our two Poisson priors, we can start sampling!
-+ Our method takes a sample from our two Poisson distributions, feeds them in the Beta distribution, and takes a sample from this distribution.
-+ We repeat this process in its entirety for each sample from the Beta distribution, so that the Beta distribution gets re-defined entirely with every draw.
-+ We then build a distribution with each of our Beta samples.
+* Each parameter of the Beta distribution has a Poisson prior.
+* The Poisson distribution is centered around a mean provided by the input values of alpha and beta.
 
-<img src="https://user-images.githubusercontent.com/33128007/63946538-4aea4f00-ca43-11e9-9bd3-2780531b3c5b.png" width=250/>
+   <img src="https://user-images.githubusercontent.com/33128007/63946540-4aea4f00-ca43-11e9-8b9a-9d4da4d46475.png" width=250/>
+
+Now that our Beta distribution defined, and pinned by our two Poisson priors, we can start sampling! Our method takes a sample from our two Poisson distributions, feeds them in the Beta distribution, and takes a sample from this distribution. We repeat this process in its entirety for each sample from the Beta distribution, so that the Beta distribution gets re-defined entirely with every draw. We then build a distribution with each of our Beta samples.
+
+    <img src="https://user-images.githubusercontent.com/33128007/63946538-4aea4f00-ca43-11e9-9bd3-2780531b3c5b.png" width=250/>
 
 
 ##  How it works in practice
