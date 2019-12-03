@@ -1,48 +1,48 @@
 ##  Contents
+This page describes the use of our application [http://www.ethics-mathematica.com/](http://www.ethics-mathematica.com) in the context of assessing the fairness of an algorithm. We first describe a real case we will use as motivating example, then describe the theoretical grounding of our approach, before diving into how it relates to our application.
+
+Here is a list of the main sections of this page:
 
 + Background
 + How it works in theory
 + How it works in practice
-+ Demo
 + Concluding remarks & next steps
 
 
 ##  Background
 
-
 ###  Confusion matrix
 
-+ Machine learning algorithms used to predict binary outcomes rely on the confusion matrix to compare and validate models
+Data scientists, researchers, biostatisticians and other statistically-oriented professionals often use the matrix pictured below, called a confusion matrix. They typically use this matrix to compare and validate models that predict binary outcomes, such as whether a patient tested positive for a disease.
 
 <img src="https://user-images.githubusercontent.com/33128007/63946537-4aea4f00-ca43-11e9-9cce-2a3fc722361f.png" width=500/>
 
 ###  Application to ethics
 
-+ Work by Mitchell et al. suggests the use of an augmented confusion matrix to assess algorithmic fairness by comparing metric performance across groups
+However, work by Mitchell et al. suggests the use of an augmented confusion matrix beyond model validation. Mitchell et al. recommend using this matrix to assess algorithmic fairness. The way they do so is by comparing model validation metrics across different groups of a population, such as men vs women or old vs young, to uncover potential biases.
 
 <img src="https://user-images.githubusercontent.com/33128007/63946521-44f46e00-ca43-11e9-9879-a102bf823e4d.png" width=500/>
 
 ###  Motivating example
 
-+ COMPAS
-	+ C orrectional O ffender M anagement P rofiling for A lternative S anctions
-	+ Tool to help judges, probation and parole officers assess a criminal defendant?s likelihood to re-offend (recidivism)
-+ ProPublica analysis
-	+ Study of 10,000 criminal records in the state of Florida
-	+ Compared predicted recidivism rate to actual recidivism rate of defendants
-	+ Showed  it disproportionally incorrectly flag black defendants compared to white defendants
+The example we will use throughout this page is a fairness audit of the COMPAS algorithm. COMPAS stands for **C**orrectional **O**ffender **M**anagement **P**rofiling for **A**lternative **S**anctions. It is a tool to help judges, probation and parole officers assess a criminal defendant's likelihood to re-offend, also called recidivism.
 
-###  How to assess unfairness of COMPAS
+The newspaper ProPublica conducted an analysis of this algorithm in 2016. They gathered 10,000 criminal records in the state of Florida and compared the rates of predicted recidivism to the actual recidivism rates of defendants. Their groundbreaking analysis showed that COMPAS disproportionately incorrectly flagged black defendants compared to white defendants.
 
-+ Compare rates between two subgroups: black and white defendants
-+ COMPAS claims rates between groups match
-	+ Positive Predicted Value (PPV) = accurate classification as higher risk
-	+ Negative Predicted Value (NPV) = accurate classification as lower risk
-+ ProPublica claims rates between groups do not match
-	+ False Negative Rates (FNR) = misclassification as lower risk
-	+ False Positive Rates (FPR) = misclassification as higher risk
+Their analysis compared model validation rates between white and black defendants, and found that rates did not match: 
+	+ False Negative Rates (FNR) did not match, which indicates that some white defendants get chronically misclassified as lower risk
+	+ False Positive Rates (FPR) did not match, which indicates that some black defendants get chronically misclassified as higher risk
 
-###  How certain are we that an algorithm is unfair?
+In response to this scrutiny, the company behind COMPAS issued a statement claiming that some of the rates between those two groups matched, which meant that their algorithm was fair after all:
+	+ Positive Predicted Value (PPV) matched across groups, which meant that the relevant individuals in both groups would get accurately classified as higher risk
+	+ Negative Predicted Value (NPV) matched across groups, which meant that the relevant individuals in both groups would get accurately classified as lower risk
+
+
+We will conduct our own audit of COMPAS using our application, and compare our findings to ProPublica's and the COMPAS originators.
+
+## How it works in theory
+
+### How certain are we that an algorithm is unfair?
 
 + Current applications of confusion matrix approach to assessing fairness ignore uncertainty
 + Potential problems
@@ -57,9 +57,6 @@
 + Builds on work from Mitchell et al. on augmented confusion matrix for AI fairness
 + Free, automated tool that is customizable to your data
 + Built on AWS, powered by Bayesian-flavored Monte Carlo models
-
-##  How it works in theory
-
 
 ###  Overview
 
