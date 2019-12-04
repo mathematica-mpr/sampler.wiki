@@ -20,15 +20,12 @@ Below is a technical summary of our architecture.
 
 The distributions that we provide come from a Beta distribution that shows the probability of true positives, true negatives, false negatives and false positives in our population.
 
-* This Beta distribution takes two parameters, alpha and beta, which signify the number of "successes" and "failures", respectively.
-* This distribution is centered around values of alpha and beta for each pane of the confusion matrix.
-* For example, the distribution of true positives will be centered around the fraction of true positives to false negatives.
+This Beta distribution takes two parameters, alpha and beta, which signify the number of "successes" and "failures", respectively. Each of these numbers is centered around values of alpha and beta corresponding to each pane of the confusion matrix. For example, the distribution of true positives will be centered around the fraction of true positives to false negatives.
 
     <img src="https://user-images.githubusercontent.com/33128007/63946539-4aea4f00-ca43-11e9-9679-9b0dd338ded7.png" width=250/>
 
 
-* Each parameter of the Beta distribution has a Poisson prior.
-* The Poisson distribution is centered around a mean provided by the input values of alpha and beta.
+Further more, each parameter of the Beta distribution has a Poisson prior. The Poisson distribution from which we sample the prior is centered around a mean provided by the input values of alpha or beta.
 
    <img src="https://user-images.githubusercontent.com/33128007/63946540-4aea4f00-ca43-11e9-8b9a-9d4da4d46475.png" width=250/>
 
