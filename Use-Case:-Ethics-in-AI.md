@@ -65,6 +65,8 @@ In addition, users are able to add rates for a different subgroup and compare th
 
 ### Architecture
 
+Below is a technical summary of our architecture.
+
 <img src="https://user-images.githubusercontent.com/33128007/63946519-44f46e00-ca43-11e9-99d6-00877e6bcddd.png" width=500/>
 
 <p>
@@ -72,7 +74,8 @@ In addition, users are able to add rates for a different subgroup and compare th
 
 ####  Model(s)
 
-* A Beta distribution that provides the probability of true positives, true negatives, false negatives and false positives in our population.
+The distributions that we provide come from a Beta distribution that shows the probability of true positives, true negatives, false negatives and false positives in our population.
+
     * This Beta distribution takes two parameters, alpha and beta, which signify the number of "successes" and "failures", respectively.
     * This distribution is centered around values of alpha and beta for each pane of the confusion matrix.
     * For example, the distribution of true positives will be centered around the fraction of true positives to false negatives.
