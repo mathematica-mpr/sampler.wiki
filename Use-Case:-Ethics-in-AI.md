@@ -30,10 +30,12 @@ The example we will use throughout this page is a fairness audit of the COMPAS a
 The newspaper ProPublica conducted an analysis of this algorithm in 2016. They gathered 10,000 criminal records in the state of Florida and compared the rates of predicted recidivism to the actual recidivism rates of defendants. Their groundbreaking analysis showed that COMPAS disproportionately incorrectly flagged black defendants compared to white defendants.
 
 Their analysis compared model validation rates between white and black defendants, and found that rates did not match: 
+
 	+ False Negative Rates (FNR) did not match, which indicates that some white defendants get chronically misclassified as lower risk
 	+ False Positive Rates (FPR) did not match, which indicates that some black defendants get chronically misclassified as higher risk
 
 In response to this scrutiny, the company behind COMPAS issued a statement claiming that some of the rates between those two groups matched, which meant that their algorithm was fair after all:
+
 	+ Positive Predicted Value (PPV) matched across groups, which meant that the relevant individuals in both groups would get accurately classified as higher risk
 	+ Negative Predicted Value (NPV) matched across groups, which meant that the relevant individuals in both groups would get accurately classified as lower risk
 
