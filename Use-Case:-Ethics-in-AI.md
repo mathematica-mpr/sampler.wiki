@@ -44,19 +44,11 @@ We will conduct our own audit of COMPAS using our application, and compare our f
 
 ### How certain are we that an algorithm is unfair?
 
-+ Current applications of confusion matrix approach to assessing fairness ignore uncertainty
-+ Potential problems
-	+ Small sample sizes
-		+ Results for small sample sizes are inherently more uncertain than for larger sample sizes
-	+ Low prevalence
-		+ It can be especially tricky to assess performance of an algorithm that handles events with a low prevalence
+Current applications of the confusion matrix approach to assessing fairness ignore uncertainty of estimates. This has wide ranging implications; for instance, ProPublica may have found that FNR did not match, but the uncertainty interval of this rate may straddle zero, meaning that we cannot be certain that the actual rate is different. This problem is especially acute in cases that have:
+	+ Small sample sizes: rates for small sample sizes are inherently more uncertain than for larger sample sizes
+	+ Low prevalence: it can be especially tricky to assess performance of an algorithm that predicts events with a low prevalence
 
-###  Our contribution
-
-+ Framework for assessing algorithmic fairness with uncertainty
-+ Builds on work from Mitchell et al. on augmented confusion matrix for AI fairness
-+ Free, automated tool that is customizable to your data
-+ Built on AWS, powered by Bayesian-flavored Monte Carlo models
+To remedy this problem, we propose a framework for assessing algorithmic fairness with uncertainty. We capture this framework in a free, automated tool that handles data from any algorithm predicting binary outcomes. The app is built on AWS, and is powered by a Bayesian-flavored Monte Carlo model. We describe the architecture and underlying model in more details below.
 
 ###  Overview
 
