@@ -52,29 +52,6 @@ Current applications of the confusion matrix approach to assessing fairness igno
 
 To remedy this problem, we propose a framework for assessing algorithmic fairness with uncertainty. We capture this framework in a free, automated tool that handles data from any algorithm predicting binary outcomes. The app is built on AWS, and is powered by a Bayesian-flavored Monte Carlo model. We describe the architecture and underlying model in more details in the Methods and architecture section.
 
-##  How it works in practice
-
-###  User input
-
-Users need to input six values:
-+ **Population**: this refers to the general population, which is different from the sample population. More details on what this mean in the COMPAS case below.
-+ **Prevalence**: this is the prevalence of the condition in the general population, which may be different than the prevalence in the sample you used in your study.
-+ The values in the **confusion matrix (true positive, false positive, false negative and true negative)**: these come from the study sample.
-
-<img src="https://user-images.githubusercontent.com/33128007/63946536-4aea4f00-ca43-11e9-91b3-a02c2760f507.png" width=500/>
-
-
-###  Output
-
-Our app will produce several items:
-
-+ Distribution around the initial values provided
-+ Description of metric triggered by mouse hover
-+ Performance metrics produced by app
-
-<img src="https://user-images.githubusercontent.com/33128007/63946542-4aea4f00-ca43-11e9-9678-54939aa09a8f.png" width=500/>
-
-
 ## Example
 
 ###  COMPAS
