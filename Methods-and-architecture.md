@@ -33,3 +33,26 @@ Now that our Beta distribution defined, and pinned by our two Poisson priors, we
 
 <img src="https://user-images.githubusercontent.com/33128007/63946538-4aea4f00-ca43-11e9-9bd3-2780531b3c5b.png" width=250/>
 
+
+##  How it works in practice
+
+###  User input
+
+Users need to input six values:
++ **Population**: this refers to the general population, which is different from the sample population. More details on what this mean in the COMPAS case below.
++ **Prevalence**: this is the prevalence of the condition in the general population, which may be different than the prevalence in the sample you used in your study.
++ The values in the **confusion matrix (true positive, false positive, false negative and true negative)**: these come from the study sample.
+
+<img src="https://user-images.githubusercontent.com/33128007/63946536-4aea4f00-ca43-11e9-91b3-a02c2760f507.png" width=500/>
+
+
+###  Output
+
+Our app will produce several items:
+
++ Distribution around the initial values provided
++ Description of metric triggered by mouse hover
++ Performance metrics produced by app
+
+<img src="https://user-images.githubusercontent.com/33128007/63946542-4aea4f00-ca43-11e9-9678-54939aa09a8f.png" width=500/>
+
