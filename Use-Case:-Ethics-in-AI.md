@@ -31,13 +31,13 @@ The newspaper ProPublica conducted an analysis of this algorithm in 2016. They g
 
 Their analysis compared model validation rates between white and black defendants, and found that rates did not match: 
 
-	+ False Negative Rates (FNR) did not match, which indicates that some white defendants get chronically misclassified as lower risk
-	+ False Positive Rates (FPR) did not match, which indicates that some black defendants get chronically misclassified as higher risk
++ False Negative Rates (FNR) did not match, which indicates that some white defendants get chronically misclassified as lower risk
++ False Positive Rates (FPR) did not match, which indicates that some black defendants get chronically misclassified as higher risk
 
 In response to this scrutiny, the company behind COMPAS issued a statement claiming that some of the rates between those two groups matched, which meant that their algorithm was fair after all:
 
-	+ Positive Predicted Value (PPV) matched across groups, which meant that the relevant individuals in both groups would get accurately classified as higher risk
-	+ Negative Predicted Value (NPV) matched across groups, which meant that the relevant individuals in both groups would get accurately classified as lower risk
++ Positive Predicted Value (PPV) matched across groups, which meant that the relevant individuals in both groups would get accurately classified as higher risk
++ Negative Predicted Value (NPV) matched across groups, which meant that the relevant individuals in both groups would get accurately classified as lower risk
 
 
 We will conduct our own audit of COMPAS using our application, and compare our findings to ProPublica's and the COMPAS originators.
@@ -54,7 +54,11 @@ To remedy this problem, we propose a framework for assessing algorithmic fairnes
 
 ###  Overview
 
+Our app allows users to input parameters of the typical confusion matrix (true and false positives, and true and false negatives) and receive an augmented distribution matrix with credible intervals for each metric (including the four original rates). 
+
 <img src="https://user-images.githubusercontent.com/33128007/63946544-4b82e580-ca43-11e9-94fe-ae53cc6c9bd0.png" width=500/>
+
+In addition, users are able to add rates for a different subgroup and compare the resulting distributions between subgroups (this feature is still in development).
 
 <p>
 </p>
