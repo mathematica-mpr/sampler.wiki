@@ -50,23 +50,23 @@ Current applications of the confusion matrix approach to assessing fairness igno
 	+ Small sample sizes: rates for small sample sizes are inherently more uncertain than for larger sample sizes
 	+ Low prevalence: it can be especially tricky to assess performance of an algorithm that predicts events with a low prevalence
 
-To remedy this problem, we propose a framework for assessing algorithmic fairness with uncertainty. We capture this framework in a free, automated tool that handles data from any algorithm predicting binary outcomes. The app is built on AWS, and is powered by a Bayesian-flavored Monte Carlo model. We describe the architecture and underlying model in more details below.
+To remedy this problem, we propose a framework for assessing algorithmic fairness with uncertainty. We capture this framework in a free, automated tool that handles data from any algorithm predicting binary outcomes. The app is built on AWS, and is powered by a Bayesian-flavored Monte Carlo model. We describe the architecture and underlying model in more details in the Methods and architecture section.
 
 ##  How it works in practice
 
 ###  User input
 
-+ **Population** refers to the general population.
-	+ This is not necesarily a sample.
-+ **Prevalence** is the prevalence of the condition in the general population.
-	+ Similarly to the population, this number can be different than the prevalence in the sample you used in your study.
-+ The values in the **confusion matrix (true positive, false positive, false negative and true negative)**
-	+ This should come from the sample you used in your study.
+Users need to input six values:
++ **Population**: this refers to the general population, which is different from the sample population. More details on what this mean in the COMPAS case below.
++ **Prevalence**: this is the prevalence of the condition in the general population, which may be different than the prevalence in the sample you used in your study.
++ The values in the **confusion matrix (true positive, false positive, false negative and true negative)**: these come from the study sample.
 
 <img src="https://user-images.githubusercontent.com/33128007/63946536-4aea4f00-ca43-11e9-91b3-a02c2760f507.png" width=500/>
 
 
 ###  Output
+
+Our app will produce several items:
 
 + Distribution around the initial values provided
 + Description of metric triggered by mouse hover
