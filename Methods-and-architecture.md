@@ -20,9 +20,9 @@ Below is a technical summary of our architecture.
 
 The distributions that we provide come from a Beta distribution that shows the probability of true positives, true negatives, false negatives and false positives in our population.
 
-    * This Beta distribution takes two parameters, alpha and beta, which signify the number of "successes" and "failures", respectively.
-    * This distribution is centered around values of alpha and beta for each pane of the confusion matrix.
-    * For example, the distribution of true positives will be centered around the fraction of true positives to false negatives.
+* This Beta distribution takes two parameters, alpha and beta, which signify the number of "successes" and "failures", respectively.
+* This distribution is centered around values of alpha and beta for each pane of the confusion matrix.
+* For example, the distribution of true positives will be centered around the fraction of true positives to false negatives.
 
     <img src="https://user-images.githubusercontent.com/33128007/63946539-4aea4f00-ca43-11e9-9679-9b0dd338ded7.png" width=250/>
 
