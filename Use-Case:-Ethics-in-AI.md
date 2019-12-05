@@ -50,7 +50,7 @@ Current applications of the confusion matrix approach to assessing fairness igno
 + Small sample sizes: rates for small sample sizes are inherently more uncertain than for larger sample sizes
 + Low prevalence: it can be especially tricky to assess performance of an algorithm that predicts events with a low prevalence
 
-To remedy this problem, we propose a framework for assessing algorithmic fairness with uncertainty. We capture this framework in a free, automated tool that handles data from any algorithm predicting binary outcomes. The app is built on AWS, and is powered by a Bayesian-flavored Monte Carlo model. We describe the architecture and underlying model in more details in the Methods and architecture section.
+To remedy this problem, we propose a framework for assessing algorithmic fairness with uncertainty. We capture this framework in a free, automated tool that handles data from any algorithm predicting binary outcomes. The app is built on AWS, and is powered by a Bayesian-flavored Monte Carlo model. We describe the architecture and underlying model in more details in the [Methods and architecture](https://github.com/mathematica-mpr/sampler/wiki/Methods-and-architecture) section of this Wiki.
 
 Below is a summary of the numbers we used with our app. Each column corresponds to the different subgroup we tested, and the rows "sample" and "population" illustrate the values that come from the sample ProPublica used and the ones from the broader U.S. incarcerated population, respectively.
 
