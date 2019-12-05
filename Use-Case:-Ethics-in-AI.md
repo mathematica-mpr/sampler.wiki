@@ -1,5 +1,5 @@
 ##  Contents
-This page describes the use of our application [http://www.ethics-mathematica.com/](http://www.ethics-mathematica.com) in the context of assessing the fairness of an algorithm. We first describe a real case we will use as motivating example, then describe the theoretical grounding of our approach, before diving into how it relates to our application.
+This page describes the use of our application [http://www.ethics-mathematica.com/](http://www.ethics-mathematica.com) in the context of assessing the fairness of an algorithm. We first describe the theoretical grounding of our app in relation to fairness, before diving into a real-life example.
 
 Here is a list of the main sections of this page:
 
@@ -12,31 +12,31 @@ Here is a list of the main sections of this page:
 
 ###  Confusion matrix
 
-Data scientists, researchers, biostatisticians and other statistically-oriented professionals often use the matrix pictured below, called a confusion matrix. They typically use this matrix to compare and validate models that predict binary outcomes, such as whether a patient tested positive for a disease.
+Data scientists, researchers, biostatisticians and other statistically-oriented professionals often use the matrix pictured below, called a confusion matrix, to compare and validate models that predict binary outcomes. An example of such a model is a predictive algorithm to determine whether a patient tested positive for a disease.
 
 <img src="https://user-images.githubusercontent.com/33128007/63946537-4aea4f00-ca43-11e9-9cce-2a3fc722361f.png" width=500/>
 
 ###  Application to ethics
 
-However, work by Mitchell et al. suggests the use of an augmented confusion matrix beyond model validation. Mitchell et al. recommend using this matrix to assess algorithmic fairness. The way they do so is by comparing model validation metrics across different groups of a population, such as men vs women or old vs young, to uncover potential biases.
+Work by Mitchell et al. suggests the use of an augmented confusion matrix beyond model validation: Mitchell et al. recommend using this matrix to assess algorithmic fairness. The way they do so is by comparing model validation metrics across different groups of a population, such as men vs women or old vs young, to uncover potential biases.
 
 <img src="https://user-images.githubusercontent.com/33128007/63946521-44f46e00-ca43-11e9-9879-a102bf823e4d.png" width=500/>
 
 ###  Motivating example
 
-The example we will use throughout this page is a fairness audit of the COMPAS algorithm. COMPAS stands for **C**orrectional **O**ffender **M**anagement **P**rofiling for **A**lternative **S**anctions. It is a tool to help judges, probation and parole officers assess a criminal defendant's likelihood to re-offend, also called recidivism.
+The example we will use throughout this page is a fairness audit of the COMPAS algorithm. COMPAS stands for **C**orrectional **O**ffender **M**anagement **P**rofiling for **A**lternative **S**anctions. It is a tool to help judges, probation and parole officers assess a criminal defendant's likelihood to re-offend, in other words, recidivism.
 
-The newspaper ProPublica conducted an analysis of this algorithm in 2016. They gathered 10,000 criminal records in the state of Florida and compared the rates of predicted recidivism to the actual recidivism rates of defendants. Their groundbreaking analysis showed that COMPAS disproportionately incorrectly flagged black defendants compared to white defendants.
+The newspaper ProPublica conducted an analysis of this algorithm in 2016. They gathered 10,000 criminal records in the state of Florida and compared the rates of predicted recidivism to the actual recidivism rates of defendants. Their groundbreaking analysis showed that COMPAS disproportionately flagged black defendants incorrectly compared to white defendants.
 
 Their analysis compared model validation rates between white and black defendants, and found that rates did not match: 
 
-+ False Negative Rates (FNR) did not match, which indicates that some white defendants get chronically misclassified as lower risk
-+ False Positive Rates (FPR) did not match, which indicates that some black defendants get chronically misclassified as higher risk
++ False Negative Rates (FNR) did not match, indicating that some white defendants get chronically misclassified as lower risk
++ False Positive Rates (FPR) did not match, indicating that some black defendants get chronically misclassified as higher risk
 
 In response to this scrutiny, the company behind COMPAS issued a statement claiming that some of the rates between those two groups matched, which meant that their algorithm was fair after all:
 
-+ Positive Predicted Value (PPV) matched across groups, which meant that the relevant individuals in both groups would get accurately classified as higher risk
-+ Negative Predicted Value (NPV) matched across groups, which meant that the relevant individuals in both groups would get accurately classified as lower risk
++ Positive Predicted Value (PPV) matched across groups, meaning that the relevant individuals in both groups would get accurately classified as higher risk
++ Negative Predicted Value (NPV) matched across groups, meaning that the relevant individuals in both groups would get accurately classified as lower risk
 
 
 We will conduct our own audit of COMPAS using our application, and compare our findings to ProPublica's and the COMPAS originators.
@@ -45,7 +45,7 @@ We will conduct our own audit of COMPAS using our application, and compare our f
 
 ### How certain are we that an algorithm is unfair?
 
-Current applications of the confusion matrix approach to assessing fairness ignore uncertainty of estimates. This has wide ranging implications; for instance, ProPublica may have found that FNR did not match, but the uncertainty interval of this rate may straddle zero, meaning that we cannot be certain that the actual rate is different. This problem is especially acute in cases that have:
+Current applications of the confusion matrix approach to assessing fairness ignore uncertainty of estimates. This has wide ranging implications; for instance, ProPublica may have found that FNR did not match, but if the uncertainty interval of the difference straddles zero, the difference may not be significant. This problem is especially acute in cases that have:
 
 + Small sample sizes: rates for small sample sizes are inherently more uncertain than for larger sample sizes
 + Low prevalence: it can be especially tricky to assess performance of an algorithm that predicts events with a low prevalence
@@ -57,7 +57,7 @@ Below is a summary of the numbers we used with our app. Each column corresponds 
 <img src="https://user-images.githubusercontent.com/33128007/63946545-4b82e580-ca43-11e9-90dc-575f89acc94d.png" width=500/>
 
 When we plug these numbers into our application, we get the resulting distributions.
-In the graphs below, we circled the metrics of most interest to us, based on the rates that ProPublica and COMPAS reported in their arguments.
+In the graphs below, we circled the metrics of most interest to us, based on the rates that ProPublica and COMPAS reported in their respective claims.
 
 + [http://www.ethics-mathematica.com/](http://www.ethics-mathematica.com/)
 
@@ -86,9 +86,10 @@ Based on those distributions, we can make statements about the validity of the c
 
 ##  Conclusion
 
-Our app offers a free, open-source tool to assess fairness in algorithms predicting binary outcomes. Its novel Bayesian flavor enables it to provide uncertainty estimates.
+Our app offers a free, open-source tool to assess fairness in algorithms predicting binary outcomes. Its novel Bayesian flavor enables us to quantify the uncertainty of each estimate.
 
 We welcome feedback and suggestions! If you have any, feel free to use the following channels:
+
 	+ [cdelannoy@mathematica-mpr.com](mailto:cdelannoy@mathematica-mpr.com)
 	+ Github
 		+ [Mathematica- mpr /sampler](https://github.com/mathematica-mpr/sampler)
