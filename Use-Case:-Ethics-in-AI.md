@@ -78,7 +78,7 @@ Based on those distributions, we can make statements about the validity of the c
 + FPR
 	+ ProPublica suggests black defendants who were not actually rearrested were nearly twice as likely to be misclassified as higher risk
 	+ Our app agrees with this bias ( W: 0.735 ; B: 0.99), but suggests a less drastic trend
-+ PPV
++ PPV & NPV
 	+ COMPAS argues that their algorithm satisfied calibration, which is similar to equal PPV and equal NPV
 	+ Our app confirms the similarities between the two groups on this metric
 		+ PPV (W: 0.690 ; B: 0.616)
