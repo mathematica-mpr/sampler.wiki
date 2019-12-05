@@ -5,7 +5,7 @@ Here is a list of the main sections of this page:
 
 + How it works in theory
 + How it works in practice
-+ Concluding remarks & next steps
++ Conclusion
 
 
 ##  How it works in theory
