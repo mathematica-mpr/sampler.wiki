@@ -3,13 +3,12 @@ This page describes the use of our application [http://www.ethics-mathematica.co
 
 Here is a list of the main sections of this page:
 
-+ Background
 + How it works in theory
 + How it works in practice
 + Concluding remarks & next steps
 
 
-##  Background
+##  How it works in theory
 
 ###  Confusion matrix
 
@@ -42,23 +41,23 @@ In response to this scrutiny, the company behind COMPAS issued a statement claim
 
 We will conduct our own audit of COMPAS using our application, and compare our findings to ProPublica's and the COMPAS originators.
 
-## How it works in theory
+## How it works in practice
 
 ### How certain are we that an algorithm is unfair?
 
 Current applications of the confusion matrix approach to assessing fairness ignore uncertainty of estimates. This has wide ranging implications; for instance, ProPublica may have found that FNR did not match, but the uncertainty interval of this rate may straddle zero, meaning that we cannot be certain that the actual rate is different. This problem is especially acute in cases that have:
-	+ Small sample sizes: rates for small sample sizes are inherently more uncertain than for larger sample sizes
-	+ Low prevalence: it can be especially tricky to assess performance of an algorithm that predicts events with a low prevalence
+
++ Small sample sizes: rates for small sample sizes are inherently more uncertain than for larger sample sizes
++ Low prevalence: it can be especially tricky to assess performance of an algorithm that predicts events with a low prevalence
 
 To remedy this problem, we propose a framework for assessing algorithmic fairness with uncertainty. We capture this framework in a free, automated tool that handles data from any algorithm predicting binary outcomes. The app is built on AWS, and is powered by a Bayesian-flavored Monte Carlo model. We describe the architecture and underlying model in more details in the Methods and architecture section.
 
-## Example
-
-###  COMPAS
+Below is a summary of the numbers we used with our app. Each column corresponds to the different subgroup we tested, and the rows "sample" and "population" illustrate the values that come from the sample ProPublica used and the ones from the broader U.S. incarcerated population, respectively.
 
 <img src="https://user-images.githubusercontent.com/33128007/63946545-4b82e580-ca43-11e9-90dc-575f89acc94d.png" width=500/>
 
-###  Try to plug these numbers in the app!
+When we plug these numbers into our application, we get the resulting distributions.
+In the graphs below, we circled the metrics of most interest to us, based on the rates that ProPublica and COMPAS reported in their arguments.
 
 + [http://www.ethics-mathematica.com/](http://www.ethics-mathematica.com/)
 
@@ -70,44 +69,34 @@ To remedy this problem, we propose a framework for assessing algorithmic fairnes
 
 <img src="https://user-images.githubusercontent.com/33128007/63946534-4a51b880-ca43-11e9-8469-c1deae1ef417.png" width=500/>
 
-###  Summary
+
+Based on those distributions, we can make statements about the validity of the claims from both parties:
 
 + FNR
-	+ ProPublica suggests white defendants who did get rearrested were nearly twice as likely to be misclassified as low risk
-	+ Face validity: app shows bias (W: 0.371 ; B:0.220) but shows a less drastic difference
+	+ ProPublica suggests white defendants who were actually rearrested were nearly twice as likely to be misclassified as low risk
+	+ Our app agrees with this bias (W: 0.371 ; B:0.220), but suggests a less drastic difference than ProPublica claims
 + FPR
-	+ ProPublica suggests black defendants who did not get rearrested were nearly twice as likely to be misclassified as higher risk
-	+ Face validity: app shows bias ( W: 0.735 ; B: 0.99) but shows a less drastic difference
+	+ ProPublica suggests black defendants who were not actually rearrested were nearly twice as likely to be misclassified as higher risk
+	+ Our app agrees with this bias ( W: 0.735 ; B: 0.99), but suggests a less drastic trend
 + PPV
 	+ COMPAS argues that their algorithm satisfied calibration, which is similar to equal PPV and equal NPV
-	+ Face validity: app confirms the similarities between the two groups on this metric
+	+ Our app confirms the similarities between the two groups on this metric
 		+ PPV (W: 0.690 ; B: 0.616)
 		+ NPV (W: 0.384 ; B: 0.336)
 
-##  Next steps & conclusion
+##  Conclusion
 
-###  Next steps
+Our app offers a free, open-source tool to assess fairness in algorithms predicting binary outcomes. Its novel Bayesian flavor enables it to provide uncertainty estimates.
 
-+ Application to other topics
-+ Storyboard
-+ Relaxing distributional assumptions
-+ Testing edge cases
-
-###  Conclusion
-
-+ Free, open-source tool for AI ethics
-+ Bayesian flavor provides uncertainty estimates
-+ Feedback welcome!
-	+ [abohl@mathematica-mpr.com](mailto:abohl@mathematica-mpr.com)
+We welcome feedback and suggestions! If you have any, feel free to use the following channels:
+	+ [cdelannoy@mathematica-mpr.com](mailto:cdelannoy@mathematica-mpr.com)
 	+ Github
 		+ [Mathematica- mpr /sampler](https://github.com/mathematica-mpr/sampler)
 		+ [Mathematica- mpr /sampler-spa](https://github.com/mathematica-mpr/sampler-spa)
 		+ [Mathematica- mpr /sampler- api](https://github.com/mathematica-mpr/sampler-api)
 [api](https://github.com/mathematica-mpr/sampler-api)
 
-##  Additional info
-
-###  References	 
+##  References	 
 
 + Fairness in AI
   + [Mitchell et al.](https://arxiv.org/pdf/1811.07867v2.pdf)
