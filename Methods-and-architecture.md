@@ -48,11 +48,11 @@ Users need to input six values:
 
 ###  Output
 
-Our app will produce several items:
+Our app will output:
 
-+ Distribution around the initial values provided
-+ Description of metric triggered by mouse hover
-+ Performance metrics produced by app
++ Distributions around the initial values provided
++ Distributions around the values of the augmented confusion matrix
++ Descriptions of each metric's meaning triggered by mouse hover
 
 <img src="https://user-images.githubusercontent.com/33128007/63946542-4aea4f00-ca43-11e9-9678-54939aa09a8f.png" width=500/>
 
