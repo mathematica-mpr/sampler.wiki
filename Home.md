@@ -2,7 +2,10 @@ Welcome to the sampler wiki!
 
 We describe a few use cases for our app.
 The code in this repo, as well as in the other sampler repos ([sampler-api](https://github.com/mathematica-mpr/sampler-api) and [sampler-spa](https://github.com/mathematica-mpr/sampler-api)) produces a server-less application written in Typescript with an Angular framework, powered by a .NET Core back-end that runs a Bayesian-flavored Monte Carlo model written in Go.
-This app produces a confusion matrix with distributions of each metric.
+This app produces a confusion matrix with distributions of each metric. Details on the model and architecture is here:
+
++ [Methods and architecture](https://github.com/mathematica-mpr/sampler/wiki/Methods-and-architecture)
+
 
 Select one of our use cases below for example applications:
 
