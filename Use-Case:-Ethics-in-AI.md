@@ -88,15 +88,6 @@ Based on those distributions, we can make statements about the validity of the c
 
 Our app offers a free, open-source tool to assess fairness in algorithms predicting binary outcomes. Its novel Bayesian flavor enables us to quantify the uncertainty of each estimate.
 
-We welcome feedback and suggestions! If you have any, feel free to use the following channels:
-
-+ [cdelannoy@mathematica-mpr.com](mailto:cdelannoy@mathematica-mpr.com)
-+ [mdulieu@mathematica-mpr.com](mailto:mdulieu@mathematica-mpr.com)
-+ Github
-	+ [Mathematica- mpr /sampler](https://github.com/mathematica-mpr/sampler)
-	+ [Mathematica- mpr /sampler-spa](https://github.com/mathematica-mpr/sampler-spa)
-	+ [Mathematica- mpr /sampler- api](https://github.com/mathematica-mpr/sampler-api)
-
 ##  References	 
 
 + Fairness in AI
