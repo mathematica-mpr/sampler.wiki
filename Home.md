@@ -18,9 +18,10 @@ Or play with the app directly:
 
 We welcome feedback and suggestions! If you have any, feel free to use the following channels:
 
-+ Constance Delannoy [cdelannoy@mathematica-mpr.com](mailto:cdelannoy@mathematica-mpr.com)
-+ Maxime Dulieu [mdulieu@mathematica-mpr.com](mailto:mdulieu@mathematica-mpr.com)
-+ Github
++ Authors:
+        + Constance Delannoy: [cdelannoy@mathematica-mpr.com](mailto:cdelannoy@mathematica-mpr.com)
+        + Maxime Dulieu: [mdulieu@mathematica-mpr.com](mailto:mdulieu@mathematica-mpr.com)
++ Github ::octocat::
 	+ [Mathematica- mpr /sampler](https://github.com/mathematica-mpr/sampler)
 	+ [Mathematica- mpr /sampler-spa](https://github.com/mathematica-mpr/sampler-spa)
 	+ [Mathematica- mpr /sampler- api](https://github.com/mathematica-mpr/sampler-api)
