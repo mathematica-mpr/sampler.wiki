@@ -19,6 +19,7 @@ Or play with the app directly:
 We welcome feedback and suggestions! If you have any, feel free to use the following channels:
 
 + :email: Authors
+
         + Constance Delannoy: [cdelannoy@mathematica-mpr.com](mailto:cdelannoy@mathematica-mpr.com)
         + Maxime Dulieu: [mdulieu@mathematica-mpr.com](mailto:mdulieu@mathematica-mpr.com)
 
