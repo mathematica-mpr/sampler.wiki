@@ -23,6 +23,6 @@ We welcome feedback and suggestions! If you have any, feel free to use the follo
   + Maxime Dulieu: [mdulieu@mathematica-mpr.com](mailto:mdulieu@mathematica-mpr.com)
 
 + :octocat: Github
-  + [Mathematica- mpr /sampler](https://github.com/mathematica-mpr/sampler)
-  + [Mathematica- mpr /sampler-spa](https://github.com/mathematica-mpr/sampler-spa)
-  + [Mathematica- mpr /sampler- api](https://github.com/mathematica-mpr/sampler-api)
+  + [Mathematica-mpr/sampler](https://github.com/mathematica-mpr/sampler)
+  + [Mathematica-mpr/sampler-spa](https://github.com/mathematica-mpr/sampler-spa)
+  + [Mathematica-mpr/sampler- api](https://github.com/mathematica-mpr/sampler-api)
