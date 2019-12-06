@@ -91,6 +91,7 @@ Our app offers a free, open-source tool to assess fairness in algorithms predict
 We welcome feedback and suggestions! If you have any, feel free to use the following channels:
 
 + [cdelannoy@mathematica-mpr.com](mailto:cdelannoy@mathematica-mpr.com)
++ [mdulieu@mathematica-mpr.com](mailto:mdulieu@mathematica-mpr.com)
 + Github
 	+ [Mathematica- mpr /sampler](https://github.com/mathematica-mpr/sampler)
 	+ [Mathematica- mpr /sampler-spa](https://github.com/mathematica-mpr/sampler-spa)
